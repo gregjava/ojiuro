@@ -1,0 +1,23 @@
+﻿# Signing secrets
+keystore.properties
+*.jks
+*.keystore
+*.pfx
+*.cer
+
+# Local configuration
+local.properties
+.env
+
+# Android / Java build files
+.gradle/
+build/
+/app/build/
+*.iml
+.idea/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+.kotlin/
